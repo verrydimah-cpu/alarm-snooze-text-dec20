@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "Fifth snooze: I'm drafting 'sorry, traffic' for a commute that's "
-    "one hallway, a cold floor, and you still under the blanket."
+    "Fifth snooze. I've updated your calendar: 9:00 standup, 9:02 "
+    "'sorry, traffic,' 9:03 'my alarm never went off.' I did. Five times."
 )
 
 
